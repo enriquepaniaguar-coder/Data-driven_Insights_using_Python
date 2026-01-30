@@ -1,6 +1,10 @@
 # 🍔 FoodHub Analysis  
 **Data-driven Insights using Python**
 
+## 📓 Notebook
+The full analysis is available here:  
+[FoodHub Analysis Notebook](FoodHub_Analysis.ipynb)
+
 ## 📌 Project Overview  
 This project leverages data analytics to optimize FoodHub’s operations.  
 The objective is to identify popular restaurants, improve delivery efficiency, and enhance customer satisfaction by analyzing customer behavior and delivery performance.
